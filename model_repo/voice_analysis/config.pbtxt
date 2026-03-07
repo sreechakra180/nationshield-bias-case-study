@@ -1,0 +1,22 @@
+name: "voice_analysis"
+platform: "python"
+max_batch_size: 8
+input [
+  {
+    name: "input_audio"
+    data_type: TYPE_FP32
+    dims: [ -1 ]
+  }
+]
+output [
+  {
+    name: "nationality"
+    data_type: TYPE_STRING
+    dims: [ 1 ]
+  },
+  {
+    name: "confidence"
+    data_type: TYPE_FP32
+    dims: [ 1 ]
+  }
+]

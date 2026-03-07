@@ -1,0 +1,23 @@
+# Core dependencies
+numpy==1.24.3
+pandas==2.0.2
+scikit-learn==1.3.0
+
+# Web framework
+streamlit==1.25.0
+
+# Database
+sqlalchemy==2.0.19
+
+# Utilities
+tqdm==4.65.0
+python-dotenv==1.0.0
+pillow==9.5.0
+tritonclient[all]==2.34.0
+
+# AI Models
+deepface==0.0.79
+torch==2.0.1
+transformers==4.30.2
+librosa==0.10.0
+opencv-python==4.8.0.74
